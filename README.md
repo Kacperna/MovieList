@@ -6,9 +6,9 @@ W aplikacji można: Wyszukiwać filmy po nazwie. Sprawdzać szczegóły filmu, t
 Filmy w bibliotece zapisują się w przeglądarce, więc nie znikają po zamknięciu strony.
 
 Żeby uruchomić aplikację, trzeba mieć zainstalowany Node.js.
-1 Pobrać projekt na komputer.
-2 Otworzyć folder projektu w terminalu.
-3 Wpisać polecenie:
+1. Pobrać projekt na komputer.
+2. Otworzyć folder projektu w terminalu.
+3. Wpisać polecenie:
 
 npm install
 
