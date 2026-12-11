@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  background-color: #151515;
+  color: white;
+  font-family: Arial;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+#root > div {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #222;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  margin: 0;
+}
+
+header span {
+  color: orange;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+main {
+  width: 84%;
+  margin: auto;
+  flex: 1;
+}
+
+.powitanie {
+  padding: 50px 0;
+}
+
+.powitanie h1 {
+  font-size: 35px;
+}
+
+.powitanie p {
+  color: #aaa;
+}
+
+input {
+  padding: 15px;
+  width: 400px;
+  max-width: 90%;
+  background-color: #292929;
+  border: 1px solid #444;
+  color: white;
+}
+
+.sekcja-filmow {
+  margin-bottom: 50px;
+}
+
+.lista-filmow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.karta-filmu {
+  cursor: pointer;
+}
+
+.plakat {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.plakat img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.karta-filmu p {
+  color: #aaa;
+}
+
+.szczegoly-filmu {
+  padding: 30px;
+  color: white;
+}
+
+.informacje-filmu {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.informacje-filmu img {
+  width: 250px;
+  border-radius: 5px;
+}
+
+.informacje-filmu h1 {
+  color: #ff8c00;
+}
+
+.opis-filmu {
+  margin-top: 30px;
+}
+
+footer {
+  background-color: #222;
+  padding: 25px;
+  text-align: center;
+  color: #aaa;
+}
+
+
